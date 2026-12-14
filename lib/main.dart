@@ -97,6 +97,45 @@ class MyApp extends StatelessWidget {
         ),
         home: const AuthWrapper(),
         debugShowCheckedModeBanner: false,
+
+        builder: (context, child) {
+          return LayoutBuilder(
+            builder: (context, constraints) {
+              if (constraints.maxWidth > 600) {
+                return Container(
+                  color: const Color(0xFFE0E0E0),
+                  child: Center(
+                    child: Container(
+                      width: 393,
+                      height: 852,
+                      decoration: BoxDecoration(
+                        color: Colors.black,
+                        borderRadius: BorderRadius.circular(45),
+                        boxShadow: const [
+                          BoxShadow(
+                            color: Colors.black26,
+                            blurRadius: 25,
+                            spreadRadius: 5,
+                          ),
+                        ],
+                      ),
+                      padding: const EdgeInsets.all(8),
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(38),
+                        child: Container(
+                          color: Colors.white,
+                          child: child,
+                        ),
+                      ),
+                    ),
+                  ),
+                );
+              }
+
+              return child!;
+            },
+          );
+        },
       ),
     );
   }
