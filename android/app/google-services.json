@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "83632492709",
+    "project_id": "smartstudytimer-b9d3f",
+    "storage_bucket": "smartstudytimer-b9d3f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83632492709:android:7142a248ef4c45b4b03d4c",
+        "android_client_info": {
+          "package_name": "com.example.smartstudytimer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPT_9pROEcBcRIvDpVAOLYJ7q59sjejOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
